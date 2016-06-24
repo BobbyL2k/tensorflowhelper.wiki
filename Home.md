@@ -82,4 +82,25 @@ Since `tfh.FeedForwardLayer` automatically resize itself to its input (try remov
 
 ### Neural Network Example
 
-As seen in the example before, create multiple layers can be quite tedious. Here's where `tfh.NeuralNetwork` comes in
+As seen in the example before, create multiple layers can be quite tedious. Here's where `tfh.NeuralNetwork` comes in. Bellow is the code we will be walking through. We will be creating 3 `tfh.FeedForwardLayer`. This is what we call a 4 Layer Feed Forward Neural Network (1 input layer, **2** hidden layer, **1** output layer). 
+
+    sess = tf.Session()
+
+    x_input = tf.placeholder(tf.float32, shape=[None])
+
+    main_nn = tfh.NeuralNetwork(
+        name="Main_Layer",
+        layers=[
+            tfh.FeedForwardLayer(features_out=2, name="FFLayer-1"),
+            tfh.FeedForwardLayer(features_out=5, name="FFLayer-2"),
+            tfh.FeedForwardLayer(features_out=3, name="FFLayer-3"),
+        ]
+    )
+
+    y_hypothesis = main_nn.connect(x_input)
+
+    sess.run(tf.initialize_all_variables())
+
+    batch = [1, 2, 3, 4]
+
+    print(sess.run(y_hypothesis, feed_dict={x_input: batch}))
