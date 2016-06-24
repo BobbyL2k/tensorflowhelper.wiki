@@ -101,6 +101,6 @@ As seen in the example before, create multiple layers can be quite tedious. Here
 
     sess.run(tf.initialize_all_variables())
 
-    batch = [1, 2, 3, 4]
+    batch = [[1], [2], [3], [4]]
 
     print(sess.run(y_hypothesis, feed_dict={x_input: batch}))
