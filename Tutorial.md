@@ -6,7 +6,7 @@ https://www.tensorflow.org/versions/r0.9/tutorials/index.html
 
 ## TensorFlowHelper tutorial
 
-The Goal of TFH is to help you quickly prototype Machine Learning model with TF. When dealing with ML models, most specifically Neural Networks, the programmer must consider the dimension that is output from each layer in the Neural Network and adjust the model in next layer to work correctly.
+The Goal of TFH is to help you quickly prototype Machine Learning model with TF. When dealing with ML models, most specifically Neural Networks, the programmer must consider the dimension that is output from each layer in the Neural Network and adjust the model in next layer to work correctly, loading and saving models, and readjusting the model itself. These are the things that TFH aims to help.
 
 Here's a simple template
 
