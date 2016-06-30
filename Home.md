@@ -8,9 +8,12 @@ TensorFlowHelper is tested only on TensorFlow r0.7 and r0.8. But any version hig
 
 1. [Install TensorFlow](https://www.tensorflow.org/versions/r0.8/get_started/os_setup.html#download-and-setup)
 
-2. Clone the repository into your workspace  
-   `$ cd /path/to/your/workspace/`  
+2. Clone the repository into your workspace
+   `$ cd /path/to/your/workspace/`
    `$ git clone https://github.com/BobbyL2k/tensorflowhelper.git`
+   Or add it as a submodule in you git repository
+   `$ cd /path/to/your/git/repository/`
+   `$ git submodule add https://github.com/BobbyL2k/tensorflowhelper.git`
 
 3. Done
 
