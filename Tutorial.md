@@ -1,5 +1,7 @@
 # Tutorial
 
+# Warning TFH is going under major redesign
+
 ## Basic TensorFlow tutorial
 
 https://www.tensorflow.org/versions/r0.9/tutorials/index.html
